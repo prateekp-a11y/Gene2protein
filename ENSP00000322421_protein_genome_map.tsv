@@ -1,0 +1,2 @@
+seqnames	start	end	width	strand	protein_id	tx_id	exon_id	exon_rank	cds_ok	protein_start	protein_end
+16	176717	176746	30	+	ENSP00000322421	ENST00000320868	ENSE00001723291	1	TRUE	1	10
